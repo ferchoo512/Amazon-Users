@@ -1,0 +1,32 @@
+{
+  "name": "taller_users",
+  "version": "1.0.0",
+  "description": "modulo para el taller de aws con serverless",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "deploy:dev": "serverless deploy --stage develop --aws-profile serverless_user_personal",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "aw",
+    "nodejs",
+    "serverless"
+  ],
+  "author": "fer",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.161",
+    "@types/node": "^25.6.0",
+    "aws-lambda": "^1.0.7",
+    "serverless": "^4.35.0",
+    "serverless-localstack": "^1.4.0",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@aws-sdk/lib-dynamodb": "^3.1041.0",
+    "bcryptjs": "^3.0.3",
+    "jsonwebtoken": "^9.0.3",
+    "uuid": "^14.0.0"
+  }
+}
